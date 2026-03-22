@@ -1,0 +1,198 @@
+[
+  {
+    "id": "1",
+    "name": "Essential Heavyweight Tee",
+    "price": 45,
+    "description": "A premium 300GSM cotton tee with a structured fit and soft tactile feel.",
+    "imageURL": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=800",
+    "category": "T-Shirts",
+    "colors": [
+      "White",
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "reviews": [
+      {
+        "id": "r1",
+        "userName": "Rahul S.",
+        "rating": 5,
+        "comment": "Best quality tee I have ever bought!",
+        "date": "2024-03-15"
+      },
+      {
+        "id": "r2",
+        "userName": "Anita K.",
+        "rating": 4,
+        "comment": "Very comfortable but a bit thick for summer.",
+        "date": "2024-03-10"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Oversized Boxy Tee",
+    "price": 55,
+    "description": "A modern oversized silhouette crafted from organic Pima cotton.",
+    "imageURL": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&q=80&w=800",
+    "category": "T-Shirts",
+    "colors": [
+      "Black",
+      "Grey",
+      "Beige"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 15,
+    "reviews": [
+      {
+        "id": "r3",
+        "userName": "Vikram M.",
+        "rating": 5,
+        "comment": "Perfect oversized fit.",
+        "date": "2024-03-12"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Classic Oxford Shirt",
+    "price": 75,
+    "description": "A timeless button-down shirt made from high-quality cotton oxford fabric.",
+    "imageURL": "https://images.unsplash.com/photo-1596755094514-f87034a264c6?auto=format&fit=crop&q=80&w=800",
+    "category": "Shirts",
+    "colors": [
+      "Blue",
+      "White",
+      "Pink"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "reviews": []
+  },
+  {
+    "id": "4",
+    "name": "Premium Fleece Hoodie",
+    "price": 85,
+    "description": "Ultra-soft fleece hoodie with a heavy weight and cozy interior.",
+    "imageURL": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&q=80&w=800",
+    "category": "Hoodies",
+    "colors": [
+      "Grey",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "reviews": [
+      {
+        "id": "r4",
+        "userName": "Sonia G.",
+        "rating": 4,
+        "comment": "So warm and cozy!",
+        "date": "2024-03-08"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Denim Trucker Jacket",
+    "price": 120,
+    "description": "A classic denim jacket with a vintage wash and durable construction.",
+    "imageURL": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&q=80&w=800",
+    "category": "Jackets",
+    "colors": [
+      "Blue",
+      "Light Blue"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 3,
+    "reviews": []
+  },
+  {
+    "id": "6",
+    "name": "Slim Fit Chinos",
+    "price": 65,
+    "description": "Versatile slim-fit chinos made from stretch cotton for all-day comfort.",
+    "imageURL": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&q=80&w=800",
+    "category": "Pants",
+    "colors": [
+      "Khaki",
+      "Navy",
+      "Black"
+    ],
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 12,
+    "reviews": []
+  },
+  {
+    "id": "7",
+    "name": "Merino Wool Sweater",
+    "price": 95,
+    "description": "Fine-knit sweater made from 100% extra-fine merino wool.",
+    "imageURL": "https://images.unsplash.com/photo-1614676471928-2ed0ad1061a4?auto=format&fit=crop&q=80&w=800",
+    "category": "Sweaters",
+    "colors": [
+      "Grey",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "reviews": []
+  },
+  {
+    "id": "8",
+    "name": "Linen Blend Shorts",
+    "price": 48,
+    "description": "Breathable linen-blend shorts perfect for warm weather.",
+    "imageURL": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&q=80&w=800",
+    "category": "Shorts",
+    "colors": [
+      "Beige",
+      "White",
+      "Blue"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "reviews": []
+  }
+]
